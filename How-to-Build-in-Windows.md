@@ -14,15 +14,12 @@ cmake -G "Visual Studio 14 2015" (or whatever VS version you have)
 This should produce visual studio files in the build directory
 
 3. Start up the solution in Visual Studio and go into the project properties.
-
 under C/C++ -> General add your glew include directory to "additional include directories."
 if anything else is missing it will let you know.  Sometimes these include directories do not translate over to the VS project for some reason.
-
 Copy four dlls to your build/Debug directory (assuming you're running the debug configuration):
 freetype6.dll, zlib1.dll, glew32.dll, SDL2.dll
 These dlls should all be in the library directories for freetype, GLEW, and SDL respectively.
 For me (adayoldbagel) only the x86 (Win32) versions of the dlls worked.  The x64 ones didn't work.
-
 Move the Assets folder that was put into that same Debug directory one level up (into build)
 
 4. Try to build and run with VS.  Hope for miracles.
