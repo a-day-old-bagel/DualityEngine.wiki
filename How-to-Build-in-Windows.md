@@ -10,8 +10,8 @@ Uncomment these and replace [some include directories] with paths to your SDL, G
 Replace [some lib directories] with paths to your SDL, GLEW, and freetype include directories.
 Use the directories already specified as examples.
 
-3. From the command line, navigate to DualityEngine directory.
-Create a folder named build and navigate to it using the command line.
+3. Inside the new DualityEngine directory, create a folder called build.
+Navigate to it using the command line.
 Make sure you have CMake installed and run the following command from the command line:
 cmake -G "Visual Studio 14 2015" (or whatever VS version you have)
 This should produce visual studio files in the build directory
