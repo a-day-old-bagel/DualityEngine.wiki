@@ -19,7 +19,7 @@ This should produce visual studio files in the build directory
 under C/C++ -> General add your glew include directory to "additional include directories."
 if anything else is missing it will let you know.  Sometimes these include directories do not translate over to the VS project for some reason.
 
-5. Copy four dlls to your build/Debug directory (assuming you're running the debug configuration):
+5. Copy four dlls to build/Debug (assuming you're running the debug configuration in VS):
 freetype6.dll, zlib1.dll, glew32.dll, SDL2.dll
 These dlls should all be in the library directories for freetype, GLEW, and SDL respectively.
 For me (adayoldbagel) only the x86 (Win32) versions of the dlls worked.  The x64 ones didn't work.
