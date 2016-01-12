@@ -1,4 +1,4 @@
-The CURRENT WORK IN PROGRESS method for compiling and running Duality in Windows is something like the following (this changes all the time)
+The CURRENT WORK IN PROGRESS (as of JAN 12 2016) method for compiling and running Duality in Windows is something like the following (this changes all the time)
 
 1. Create a visual studio project with cmake:
 In the root CMakeLists.txt there are two lines that read:
