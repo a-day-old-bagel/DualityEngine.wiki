@@ -8,6 +8,7 @@ set(CMAKE_PREFIX_PATH ${CMAKE_PREFIX_PATH} [some include directories])
 set(CMAKE_LIBRARY_PATH ${CMAKE_LIBRARY_PATH} [some lib directories])
 Uncomment these and replace [some include directories] with paths to your SDL, GLEW, and freetype library directories.
 Replace [some lib directories] with paths to your SDL, GLEW, and freetype include directories.
+Use the directories already specified as examples.
 
 3. From the command line, navigate to DualityEngine directory.
 Create a folder named build and navigate to it using the command line.
