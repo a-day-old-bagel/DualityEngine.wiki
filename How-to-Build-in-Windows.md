@@ -2,8 +2,8 @@ The CURRENT WORK IN PROGRESS method for compiling and running Duality in Windows
 
 1. Create a visual studio project with cmake:
 In the root CMakeLists.txt there are two lines that read:
-#set(CMAKE_PREFIX_PATH ${CMAKE_PREFIX_PATH} [some include directories])
-#set(CMAKE_LIBRARY_PATH ${CMAKE_LIBRARY_PATH} [some lib directories])
+set(CMAKE_PREFIX_PATH ${CMAKE_PREFIX_PATH} [some include directories])
+set(CMAKE_LIBRARY_PATH ${CMAKE_LIBRARY_PATH} [some lib directories])
 Uncomment these and replace [some include directories] with paths to your SDL, GLEW, and freetype library directories.
 Replace [some lib directories] with paths to your SDL, GLEW, and freetype include directories.
 
