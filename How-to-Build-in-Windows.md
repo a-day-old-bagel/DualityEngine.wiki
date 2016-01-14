@@ -6,8 +6,8 @@ The CURRENT WORK IN PROGRESS (as of JAN 12 2016) method for compiling and runnin
 In the root CMakeLists.txt there are two lines that read:
 set(CMAKE_PREFIX_PATH ${CMAKE_PREFIX_PATH} [some include directories])
 set(CMAKE_LIBRARY_PATH ${CMAKE_LIBRARY_PATH} [some lib directories])
-Uncomment these and replace [some include directories] with paths to your SDL, GLEW, and freetype library directories.
-Replace [some lib directories] with paths to your SDL, GLEW, and freetype include directories.
+Uncomment these and replace [some include directories] with paths to your SDL, GLEW, and freetype include directories.
+Replace [some lib directories] with paths to your SDL, GLEW, and freetype library (dll) directories.
 Use the directories already specified as examples.
 
 3. Inside the new DualityEngine directory, create a folder called build.
