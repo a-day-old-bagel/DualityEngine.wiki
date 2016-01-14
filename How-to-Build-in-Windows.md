@@ -25,6 +25,6 @@ freetype6.dll, zlib1.dll, glew32.dll, SDL2.dll
 These dlls should all be in the library directories for freetype, GLEW, and SDL respectively.
 For me (adayoldbagel) only the x86 (Win32) versions of the dlls worked.  The x64 ones didn't work.
 
-6. Move the Assets folder from the root directory into build
+6. Copy the Assets folder from the root directory into build
 
 7. Try to build and run with VS.  Hope for miracles.
