@@ -1,2 +1,2 @@
 Duality is experimenting with an event driven system to aid in cohesion of systems and get rid of the shared bank.  This structure chart briefly outlines one of the ideas on how to do this.
-![CEQ design idea](http://i.imgur.com/TAuTNbY.png)
+![CEQ design idea](http://i.imgur.com/x9gzsJs.png)
